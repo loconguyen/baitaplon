@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="./assets/css/login.css">
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header GIỐNG HỆT trang chủ -->
+      <div class="header-top">
+        <div class="container">
+             <div class="header">
+            <div class="inner-header-top">
+                <div class="logo">
+                   <a href="index.html" target="_self"> <img src="./assets/images/logo.png" alt=""></a>
+                </div>
+                <div class="form-search">
+                    <span class="search-btn" onclick="searchProducts()"><i class="fa-solid fa-magnifying-glass"></i></span>
+                    <input type="search" id="searchInput" class="form-search-input" placeholder="Tìm kiếm sp...">
+                </div>
+
+                <div class="inner-left">
+                    <a href=""><i class="fa-solid fa-cart-shopping"></i>
+                    <p>Giỏ hàng</p></a>
+                    <a href=""><i class="fa-solid fa-user"></i>
+                    <p>Tài khoản</p>
+                    </a>
+                     
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <div class="header-bottom">
+            <div class="container">
+                <div class="inner-header-bottom">
+  <div class="menu-toggle">
+    <i class="fa-solid fa-bars"></i>
+    <span>Danh mục sản phẩm</span> 
+    <div class="danh-muc">
+      <ul>
+        <li><a href="rau-cu-qua.html">Rau - củ - quả</a></li>
+        <li><a href="thuc-pham-song.html">Thực phẩm tươi sống - hải sản</a></li>
+        <li><a href="thuc-pham-kho.html">Thực phẩm khô - bánh kẹo & snack</a></li>
+        <li><a href="do-uong.html">Đồ uống</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+            </div>
+        </div>
+     </div>
+     
+
+   <!-- endheader -->
+                
+                <!-- Mobile Auth Buttons -->
+                <div class="mobile-auth">
+                    <a href="" class="btn btn-login">Đăng nhập</a>
+                    <a href="" class="btn btn-signup">Đăng ký</a>
+                </div>
+            </ul>
+
+            <!-- Desktop Auth Buttons -->
+            <div class="auth-buttons desktop-auth">
+                <a href="index.html" class="btn btn-login">Đăng nhập</a>
+                <a href="" class="btn btn-signup">Đăng ký</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <h1>Đăng nhập tài khoản</h1>
+                    <p>Chào mừng trở lại! Vui lòng đăng nhập để tiếp tục</p>
+                </div>
+
+                <!-- Social Login Buttons -->
+                <div class="social-auth">
+                    <button class="btn-social btn-google">
+                        <i class="fab fa-google"></i>
+                        Đăng nhập với Google
+                    </button>
+                    <button class="btn-social btn-facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        Đăng nhập với Facebook
+                    </button>
+                </div>
+
+                <div class="auth-divider">
+                    <span>hoặc đăng nhập với email</span>
+                </div>
+
+                <!-- Login Form -->
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        <div class="error-message" id="emailError"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Mật khẩu *</label>
+                        <div class="password-input-wrapper">
+                            <input type="password" id="password" name="password" required placeholder="Nhập mật khẩu của bạn">
+                            <button type="button" class="toggle-password" id="togglePassword">
+                                <i class="far fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="error-message" id="passwordError"></div>
+                    </div>
+
+                    <div class="form-options">
+                        <div class="checkbox-group">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="remember" name="remember">
+                                <span class="checkmark"></span>
+                                <span class="checkbox-text">Ghi nhớ đăng nhập</span>
+                            </label>
+                        </div>
+                        <a href="password.html" class="forgot-password">Quên mật khẩu?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-login-submit" id="submitBtn">
+                        <span class="btn-text">Đăng nhập</span>
+                        <div class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i>
+                        </div>
+                    </button>
+                </form>
+
+                <div class="login-footer">
+                    <p>Chưa có tài khoản? <a href="dangki.html" class="text-link">Đăng ký ngay</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+c
+    <script src="js/login.js"></script>
+</body>
+
+</html>
+
+
